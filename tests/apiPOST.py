@@ -34,9 +34,7 @@ def test_post_create_object():
         assert response_body["data"]["price"] == 1849.99
         assert response_body["data"]["CPU model"] == "Intel Core i9"
         assert response_body["data"]["Hard disk size"] == "1 TB"
-
-        # Store the created ID for potential cleanup (in a real test, you might delete it)
         created_id = response_body["id"]
-        print(f"Created object ID: {created_id}")  # For logging
+        print(f"Created object ID: {created_id}") 
 
         browser.close()
