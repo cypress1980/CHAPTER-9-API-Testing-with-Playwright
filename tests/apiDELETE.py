@@ -13,7 +13,6 @@ def test_delete_object():
             "Hard disk size": "1 TB"
         }
     }
-
     with sync_playwright() as p:
         browser = p.chromium.launch()
         context = browser.new_context()
@@ -35,6 +34,6 @@ def test_delete_object():
         print("the delete response body",delete_response.json())
         assert delete_response.status == 200
         delete_body = delete_response.json()
-        assert "message" in delete_body  # Assuming success message like "Object with id '{object_id}' has been deleted"
+        assert "message" in delete_body
 
         browser.close()

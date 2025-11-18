@@ -12,7 +12,6 @@ def test_put_update_object():
             "Hard disk size": "1 TB"
         }
     }
-
     update_payload = {
         "name": "Apple MacBook Pro 16 Updated",
         "data": {
@@ -23,7 +22,6 @@ def test_put_update_object():
             "color": "silver"
         }
     }
-
     with sync_playwright() as p:
         browser = p.chromium.launch()
         context = browser.new_context()

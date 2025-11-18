@@ -2,7 +2,6 @@ import json
 from playwright.sync_api import sync_playwright
 BASE_URL = "https://api.restful-api.dev"
 def test_post_create_object():
-    """Test POST request to create a new object."""
     payload = {
         "name": "Apple MacBook Pro 16",
         "data": {
@@ -12,7 +11,6 @@ def test_post_create_object():
             "Hard disk size": "1 TB"
         }
     }
-    
     with sync_playwright() as p:
         browser = p.chromium.launch()
         context = browser.new_context()

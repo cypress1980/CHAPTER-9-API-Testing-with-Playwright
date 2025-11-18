@@ -1,6 +1,5 @@
 from playwright.sync_api import sync_playwright, expect
 
-# Base URL
 BASE_URL = "https://api.restful-api.dev"
 
 def test_get_all_objects():
@@ -16,5 +15,4 @@ def test_get_all_objects():
         print("the response body",response_body)
         assert isinstance(response_body, list)
         assert len(response_body) > 0  # At least one object exists
-
         browser.close()
